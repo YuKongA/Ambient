@@ -1,0 +1,16 @@
+[versions]
+agp = "9.1.0"
+ezXHelper = "3.1.1-rc1"
+kotlin = "2.3.10"
+xposed = "82"
+
+[libraries]
+ezXHelper-core = { module = "io.github.kyuubiran.ezxhelper:core", version.ref = "ezXHelper" }
+ezXHelper-xposed-api = { module = "io.github.kyuubiran.ezxhelper:xposed-api-82", version.ref = "ezXHelper" }
+ezXHelper-android-utils = { module = "io.github.kyuubiran.ezxhelper:android-utils", version.ref = "ezXHelper" }
+
+xposed = { module = "de.robv.android.xposed:api", version.ref = "xposed" }
+
+[plugins]
+android-application = { id = "com.android.application", version.ref = "agp" }
+kotlin-android = { id = "org.jetbrains.kotlin.android", version.ref = "kotlin" }
